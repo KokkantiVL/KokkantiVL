@@ -1,6 +1,6 @@
 # Hey, I'm Lohith 👋
 
-Software Engineer with 5+ years of experience building distributed systems at scale — Kafka, Redis, sharded databases, and event-driven architectures. MS in Data Science from University at Buffalo. Currently exploring **C++**, **CUDA**, and systems programming.
+Software Engineer with 4 years of experience building distributed systems at scale — Kafka, Redis, sharded databases, and event-driven architectures. MS in Data Science from University at Buffalo. Currently exploring **C++**, **CUDA**, and systems programming.
 
 ## What I had worked on
 
@@ -62,6 +62,5 @@ Software Engineer with 5+ years of experience building distributed systems at sc
 
 ## Where to find me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkata-lohith-kokkanti)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/KokkantiVL)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:lohithkokkanti@gmail.com)
